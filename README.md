@@ -3,7 +3,7 @@
 
 A personal developer portfolio built to showcase my projects, technical skills, learning journey, and interests in software development.
 
-🌐 **Live Website:** http://127.0.0.1:3000/index.html?vscode-livepreview=true#contact
+🌐 **Live Website:** https://mahijainportfolio.tiiny.site/
 
 ## About
 
